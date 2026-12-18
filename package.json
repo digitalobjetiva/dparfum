@@ -1,4 +1,12 @@
 {
+  "name": "dparfum",
+  "version": "3.0.0",
+  "scripts": {
+    "lint": "node --check sync_products.js",
+    "typecheck": "node -e \"console.log('Static HTML/JS site - no TypeScript')\"",
+    "test": "node --check sync_products.js",
+    "build": "echo Static site ready"
+  },
   "dependencies": {
     "@google/generative-ai": "^0.24.1"
   }
